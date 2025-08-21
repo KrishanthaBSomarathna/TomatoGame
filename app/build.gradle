@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.tomatogame'
+    namespace 'com.example.bananagame'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.tomatogame"
+        applicationId "com.example.bananagame"
         minSdk 24
         targetSdk 34
         versionCode 1

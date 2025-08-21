@@ -6,34 +6,33 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_gravity="center"
-    android:background="@drawable/leaderboard"
+    android:background="@drawable/scoreboard2"
     tools:context=".Controller.ViewControllers.LeaderBoard.LeaderBoard">
 
-    <ImageButton
-        android:id="@+id/signout"
-        android:layout_width="93dp"
-        android:layout_height="51dp"
+<!--    <ImageButton-->
+<!--        android:id="@+id/signout"-->
+<!--        android:layout_width="93dp"-->
+<!--        android:layout_height="51dp"-->
 
 
-        android:background="@drawable/signout"
+<!--        android:background="@drawable/signout"-->
 
-        android:outlineAmbientShadowColor="#3D000000"
-        android:outlineSpotShadowColor="#1F000000"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+<!--        android:outlineAmbientShadowColor="#3D000000"-->
+<!--        android:outlineSpotShadowColor="#1F000000"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        tools:layout_editor_absoluteX="318dp" />-->
 
     <TextView
         android:id="@+id/myScore"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="96dp"
+        android:layout_marginTop="28dp"
         android:fontFamily="@font/baloo"
         android:text="0"
         android:textColor="#6C1EB1"
         android:textSize="60sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.529"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -42,7 +41,7 @@
         android:id="@+id/player1Name"
         android:layout_width="wrap_content"
         android:layout_height="45dp"
-        android:layout_marginStart="104dp"
+        android:layout_marginStart="72dp"
         android:fontFamily="@font/baloo"
         android:text="Loading"
         android:textColor="#7a3a21"
@@ -51,14 +50,14 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.422" />
+        app:layout_constraintVertical_bias="0.247" />
 
     <TextView
 
         android:id="@+id/player2Name"
         android:layout_width="wrap_content"
         android:layout_height="45dp"
-        android:layout_marginStart="104dp"
+        android:layout_marginStart="72dp"
         android:fontFamily="@font/baloo"
         android:text="Loading"
         android:textColor="#7a3a21"
@@ -67,30 +66,14 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.525" />
-
-    <TextView
-
-        android:id="@+id/player5Name"
-        android:layout_width="wrap_content"
-        android:layout_height="45dp"
-        android:layout_marginStart="104dp"
-        android:fontFamily="@font/baloo"
-        android:text="Loading"
-        android:textColor="#7a3a21"
-        android:textSize="25dp"
-        android:textStyle="bold"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.798" />
+        app:layout_constraintVertical_bias="0.421" />
 
     <TextView
 
         android:id="@+id/player4Name"
         android:layout_width="wrap_content"
         android:layout_height="45dp"
-        android:layout_marginStart="104dp"
+        android:layout_marginStart="72dp"
         android:fontFamily="@font/baloo"
         android:text="Loading"
         android:textColor="#7a3a21"
@@ -99,14 +82,14 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.701" />
+        app:layout_constraintVertical_bias="0.793" />
 
     <TextView
 
         android:id="@+id/player3Name"
         android:layout_width="wrap_content"
         android:layout_height="45dp"
-        android:layout_marginStart="104dp"
+        android:layout_marginStart="72dp"
         android:fontFamily="@font/baloo"
         android:text="Loading"
         android:textColor="#7a3a21"
@@ -115,7 +98,7 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.616" />
+        app:layout_constraintVertical_bias="0.591" />
 
     <TextView
         android:id="@+id/player1Score"
@@ -128,26 +111,10 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.814"
+        app:layout_constraintHorizontal_bias="0.809"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.406" />
-
-    <TextView
-        android:id="@+id/player5Score"
-        android:layout_width="wrap_content"
-        android:layout_height="50dp"
-        android:fontFamily="@font/baloo"
-        android:text="0"
-        android:textColor="#0843F3"
-        android:textSize="45dp"
-        android:textStyle="bold"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.811"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.778" />
+        app:layout_constraintVertical_bias="0.227" />
 
     <TextView
         android:id="@+id/player4Score"
@@ -160,10 +127,10 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.814"
+        app:layout_constraintHorizontal_bias="0.833"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.681" />
+        app:layout_constraintVertical_bias="0.791" />
 
     <TextView
         android:id="@+id/player3Score"
@@ -176,10 +143,10 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.814"
+        app:layout_constraintHorizontal_bias="0.815"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.601" />
+        app:layout_constraintVertical_bias="0.588" />
 
     <TextView
         android:id="@+id/player2Score"
@@ -192,10 +159,10 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.814"
+        app:layout_constraintHorizontal_bias="0.815"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.522" />
+        app:layout_constraintVertical_bias="0.424" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

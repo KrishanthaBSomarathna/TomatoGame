@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".Controller.ViewControllers.Authentication.Authentication"
-    android:background="@drawable/regbg">
+    android:background="@drawable/logbg2">
 
     <LinearLayout
         android:id="@+id/phonelayout"

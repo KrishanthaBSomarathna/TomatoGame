@@ -4,14 +4,14 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/gameoverbg">
+    android:background="@drawable/gameoverr">
 
     <TextView
         android:id="@+id/popuptext"
         android:layout_width="331dp"
         android:layout_height="71dp"
         android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="24dp"
+        android:layout_marginBottom="232dp"
         android:fontFamily="@font/baloo"
         android:gravity="center"
         android:text=""
@@ -54,7 +54,7 @@
         android:layout_width="193dp"
         android:layout_height="80dp"
         android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="80dp"
+        android:layout_marginBottom="140dp"
         android:background="@drawable/retry"
         android:text="Restart"
         android:textColor="#FFFFFF"

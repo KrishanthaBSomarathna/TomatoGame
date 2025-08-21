@@ -57,7 +57,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="281dp"
                 android:layout_marginTop="20dp"
-                android:background="@drawable/s" />
+                android:background="@drawable/bananascr" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -67,14 +67,14 @@
                 android:textStyle="bold"
                 android:textColor="#0E0303"
                 android:text="In this example, you can see equations as\n941 + 56 = 99_?_\n
-You need to find the tomato hidden value. After finding the correct answer, you need to click the number button.\n
+You need to find the banana hidden value. After finding the correct answer, you need to click the number button.\n
 In this case, the answer is 7 (941 + 56 = 997), so you need to click the number 7 button."/>
 
             <ImageView
                 android:layout_width="386dp"
                 android:layout_height="221dp"
                 android:layout_marginTop="10dp"
-                android:background="@drawable/numberpad" />
+                android:background="@drawable/bananabtn" />
 
             <TextView
                 android:layout_width="wrap_content"

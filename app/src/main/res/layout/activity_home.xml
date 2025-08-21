@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/ho"
+    android:background="@drawable/bgg"
     tools:context=".Controller.ViewControllers.Home.Home">
 
     <LinearLayout
@@ -62,14 +62,14 @@
             android:layout_marginTop="5dp"
             android:layout_height="65dp"
             android:backgroundTint="@android:color/transparent"
-            android:foreground="@drawable/scorebtn" />
+            android:foreground="@drawable/scorebtnn" />
 
         <Button
             android:id="@+id/help"
             android:layout_width="65dp"
             android:layout_height="65dp"
             android:backgroundTint="@android:color/transparent"
-            android:foreground="@drawable/help" />
+            android:foreground="@drawable/help2" />
     </LinearLayout>
 
 

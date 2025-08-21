@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "127277351219",
+    "project_id": "bananagame-38184",
+    "storage_bucket": "bananagame-38184.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127277351219:android:6982e179e7f9591d2c7e46",
+        "android_client_info": {
+          "package_name": "com.example.bananagame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "127277351219-5m54cpknep2r9suk3cq70cpi0rr6dlgj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bananagame",
+            "certificate_hash": "2b5c2bce6f49fbaf0433c65dae402078343885b9"
+          }
+        },
+        {
+          "client_id": "127277351219-k78jr28udpfo57slac1ei5ui3jodn9no.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjqehybxUukEcIhWwYd73aluXIipM8vFc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "127277351219-k78jr28udpfo57slac1ei5ui3jodn9no.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
